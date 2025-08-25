@@ -1,0 +1,12 @@
+{
+  "name": "test-ori",
+  "version": "1.0.0",
+  "description": "test somethings about weborigami",
+  "main": "index.js",
+  "scripts": {
+    "start": "ori serve watch ., =debug site.ori/",
+    "build": ""
+  },
+  "author": "Ben Kenawell",
+  "license": "ISC"
+}
