@@ -1,0 +1,5 @@
+{
+  test.html = posts/test.liquid({contents: "test"})
+  posts = Tree.map(<posts>, {extension: ".md->.liquid"})
+  templated = Tree.map(posts, post => (Dev.log(post), Origami.unpack(post)))
+}

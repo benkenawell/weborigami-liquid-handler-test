@@ -3,10 +3,17 @@
   "version": "1.0.0",
   "description": "test somethings about weborigami",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "ori serve watch ., =debug site.ori/",
     "build": ""
   },
   "author": "Ben Kenawell",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@weborigami/async-tree": "^0.4.2",
+    "@weborigami/language": "^0.4.2",
+    "gray-matter": "^4.0.3",
+    "liquidjs": "^10.21.1"
+  }
 }
